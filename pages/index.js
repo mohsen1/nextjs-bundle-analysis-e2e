@@ -46,6 +46,9 @@ export default function Home() {
             </a>{" "}
             center.
           </p>
+          <p className="max-w-md text-sm leading-7 text-zinc-500 dark:text-zinc-300">
+            Missing base artifact validation branch.
+          </p>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
           <a
