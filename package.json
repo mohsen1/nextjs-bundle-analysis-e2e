@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "nextBundleAnalysis": {
+    "buildOutputDirectory": "dist",
     "outputMode": "check",
     "minimumChangeThreshold": 1,
     "minimumTotalChangeThreshold": 1,
