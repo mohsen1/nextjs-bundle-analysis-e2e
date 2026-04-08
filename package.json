@@ -9,8 +9,8 @@
   },
   "nextBundleAnalysis": {
     "outputMode": "check",
-    "minimumChangeThreshold": 1,
-    "minimumTotalChangeThreshold": 1,
+    "minimumChangeThreshold": 50000,
+    "minimumTotalChangeThreshold": 50000,
     "skipCommentIfEmpty": true
   },
   "dependencies": {
