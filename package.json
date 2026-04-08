@@ -7,6 +7,12 @@
     "build": "next build",
     "start": "next start"
   },
+  "nextBundleAnalysis": {
+    "outputMode": "check",
+    "minimumChangeThreshold": 1,
+    "minimumTotalChangeThreshold": 1,
+    "skipCommentIfEmpty": true
+  },
   "dependencies": {
     "next": "16.2.2",
     "react": "19.2.4",
