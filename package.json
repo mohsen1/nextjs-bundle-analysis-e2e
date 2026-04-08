@@ -8,7 +8,7 @@
     "start": "next start"
   },
   "nextBundleAnalysis": {
-    "outputMode": "check",
+    "outputMode": "both",
     "minimumChangeThreshold": 1,
     "minimumTotalChangeThreshold": 1,
     "skipCommentIfEmpty": true
