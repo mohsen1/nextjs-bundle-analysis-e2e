@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
+import _ from "lodash";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -12,6 +13,15 @@ const geistMono = Geist_Mono({
 });
 
 export default function Home() {
+  const featuredWords = _.shuffle([
+    "bundle",
+    "analysis",
+    "check",
+    "comment",
+    "report",
+    "threshold",
+  ]).join(" / ");
+
   return (
     <div
       className={`${geistSans.className} ${geistMono.className} flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black`}
@@ -45,6 +55,9 @@ export default function Home() {
               Learning
             </a>{" "}
             center.
+          </p>
+          <p className="max-w-md text-sm leading-7 text-zinc-500 dark:text-zinc-300">
+            Live validation string: {featuredWords}
           </p>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">

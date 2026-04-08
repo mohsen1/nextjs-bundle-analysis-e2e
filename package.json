@@ -9,11 +9,12 @@
   },
   "nextBundleAnalysis": {
     "outputMode": "check",
-    "minimumChangeThreshold": 1,
-    "minimumTotalChangeThreshold": 1,
+    "minimumChangeThreshold": 50000,
+    "minimumTotalChangeThreshold": 50000,
     "skipCommentIfEmpty": true
   },
   "dependencies": {
+    "lodash": "^4.18.1",
     "next": "16.2.2",
     "react": "19.2.4",
     "react-dom": "19.2.4"
